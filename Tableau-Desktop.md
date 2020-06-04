@@ -35,3 +35,6 @@ Formatting note: Tableau adds a “Number of Records” column automatically and
 
 If you create a visualization based on the data from the query, Tableau Desktop will also allow you to export that visualization (either in a worksheet or in a dashboard) as an image (.png, .bmp, or .jpg format). You can also print worksheets and dashboards to PDF. You can also export just the data used in a particular worksheet from the Worksheet menu.
 
+### Custom Reports from Results
+
+Tableau is designed to create visualizations, including both tables and charts/graphs. Tableau can easily add totals and subtotals, filter out certain groups or date ranges, create custom groups, change the names of variables and data points, etc. It may be possible or even advisable to generate custom visuals in Tableau rather than using a SQL query to perform aggregations and add formatting. You can either join the tables directly in Tableau or use custom SQL to join tables and select specific columns.
