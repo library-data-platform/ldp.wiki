@@ -15,3 +15,11 @@
 Note: It is possible to join custom SQL to other existing tables in the database, which might be necessary if you can’t accomplish everything in a single SQL statement
 
 See also: [Tableau documentation on custom SQL](https://onlinehelp.tableau.com/current/pro/desktop/en-us/customsql.htm)
+
+### Building Queries In Tool
+
+Tableau gives direct access to database tables, so tables can be joined ad hoc in the tool
+
+* Drag tables one by one into data source canvas, but note that order matters: Tableau tries to determine joins automatically by table contents, hard to fix later
+* Can adjust whether Tableau uses left/right/inner/outer join by clicking on the Venn diagram between the tables
+
