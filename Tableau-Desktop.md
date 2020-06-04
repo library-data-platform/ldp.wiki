@@ -1,12 +1,12 @@
 [Tableau Desktop](https://www.tableau.com/products/desktop) is believed to be compatible with LDP.
 
-### Connecting
+## Connecting
 
 * Start Tableau Desktop
 * From Connect… To a Server… More… select PostgreSQL
 * Input connection details
 
-### Executing Custom SQL
+## Executing Custom SQL
 
 * Select “New Custom SQL” from sidebar
 * Paste in single SQL statement, but do not include trailing “;”
@@ -16,10 +16,22 @@ Note: It is possible to join custom SQL to other existing tables in the database
 
 See also: [Tableau documentation on custom SQL](https://onlinehelp.tableau.com/current/pro/desktop/en-us/customsql.htm)
 
-### Building Queries In Tool
+## Building Queries In Tool
 
 Tableau gives direct access to database tables, so tables can be joined ad hoc in the tool
 
 * Drag tables one by one into data source canvas, but note that order matters: Tableau tries to determine joins automatically by table contents, hard to fix later
 * Can adjust whether Tableau uses left/right/inner/outer join by clicking on the Venn diagram between the tables
+
+## Viewing and Saving Results
+
+### Basic Data Export to CSV
+
+Immediately after executing the query, a user can use the Data menu to export results to a .csv file, which could then be opened in Excel or another data analysis program.
+
+Formatting note: Tableau adds a “Number of Records” column automatically and may reorder other columns alphabetically, so the exported CSV may not match the Tableau table.
+
+### Export Worksheet
+
+If you create a visualization based on the data from the query, Tableau Desktop will also allow you to export that visualization (either in a worksheet or in a dashboard) as an image (.png, .bmp, or .jpg format). You can also print worksheets and dashboards to PDF. You can also export just the data used in a particular worksheet from the Worksheet menu.
 
