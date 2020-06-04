@@ -17,3 +17,5 @@ SELECT pg_timezone_names();
 ```
 
 Setting the timezone using `SET timezone` only affects the current session.  To run this command every time a new session begins, use `Edit Connection` in DBeaver to modify the connection parameters.  Under `Connection settings > Initialization > Connection > Bootstrap queries`, select `Configure`.  Then select `Add` and enter the `SET timezone = . . . ;` command with your timezone.
+
+![Setting timezone in DBeaver](https://github.com/folio-org/ldp/wiki/images/dbeaver_timezone.png)
