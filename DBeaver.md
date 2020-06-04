@@ -1,6 +1,6 @@
 DBeaver is used extensively by LDP query writers and is believed to be compatible with LDP.  The [DBeaver Community Edition](https://dbeaver.io/) is free and open source.
 
-## Connecting with DBeaver
+# Connecting with DBeaver
 
 1. From the "Database" menu, select "New Database Connection"
 2. In the wizard that pops up, search for "PostgreSQL." Select it and click "Next >".
@@ -14,6 +14,6 @@ DBeaver is used extensively by LDP query writers and is believed to be compatibl
    3. Under "Tables", double click on a table name to see basic information about the table, including a tab that shows the data
 8. From the "SQL Editor" menu, select "New SQL Editor" to paste in and run an SQL query
 
-## Known issues
+# Known issues
 
 * [Incorrect timezone with Redshift](https://github.com/folio-org/ldp/wiki/DBeaver-timezone)
