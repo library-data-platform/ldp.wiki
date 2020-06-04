@@ -1,4 +1,4 @@
-DBeaver is used extensively by LDP query writers and is believed to be compatible with LDP.  The [Community Edition](https://dbeaver.io/) is free and open source.
+DBeaver is used extensively by LDP query writers and is believed to be compatible with LDP.  The [[https://dbeaver.io/|Community Edition]] is free and open source.
 
 Known issues:
-* [[Timezone set incorrectly|DBeaver timezone]]
+* [[DBeaver timezone|Timezone set incorrectly]]
