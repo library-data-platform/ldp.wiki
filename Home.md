@@ -1,4 +1,4 @@
-## Welcome to the LDP community wiki!
+# Welcome to the LDP community wiki!
 
 ## Database tools compatibility
 
