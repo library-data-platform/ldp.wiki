@@ -1,6 +1,8 @@
 # Welcome to the LDP community wiki!
 
-## Database tools compatibility
+## Database tools
+
+This is a collection of contributed notes on LDP compatibility with database tools for querying/reporting, visualization, and data analysis.
 
 * [DBeaver](https://github.com/folio-org/ldp/wiki/DBeaver)
 * [Tableau Desktop](https://github.com/folio-org/ldp/wiki/Tableau-Desktop)
