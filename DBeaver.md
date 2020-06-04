@@ -6,4 +6,4 @@ DBeaver is used extensively by LDP query writers and is believed to be compatibl
 
 ### Known issues
 
-* [Fixing an incorrect timezone in Redshift](https://github.com/folio-org/ldp/wiki/DBeaver-timezone)
+* [Incorrect timezone with Redshift](https://github.com/folio-org/ldp/wiki/DBeaver-timezone)
