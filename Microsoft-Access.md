@@ -1,5 +1,7 @@
 LDP is believed to be compatible with [Microsoft Access](http://office.microsoft.com/access).
 
+## Installation notes
+
 * [Installing a PostgreSQL ODBC driver](https://github.com/folio-org/ldp/wiki/Microsoft-Access-PostgreSQL-driver)
 
 ## Setup for MS Access 2016
