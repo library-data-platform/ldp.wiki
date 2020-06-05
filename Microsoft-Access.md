@@ -19,3 +19,14 @@ First, make sure your Windows machine has the right driver to connect to a Postg
 * Select the appropriate “ODBC Data Sources” link (32 or 64-bit)
 
 ![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_2016_1.png)
+
+* Click “Add”
+* Choose “PostgreSQL Unicode...”
+
+![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_2016_2.png)
+
+* Enter connection details and test connect. If connect is good, click “Save”
+* **Note: Ensure that SSL Mode is set to "require"**
+
+![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_2016_3.png)
+
