@@ -74,3 +74,16 @@ You should now be connected to the Data Warehouse and can create queries.
 
 Note: these instructions work for MS Access 2019. If they do not work for previous versions of MS Access, the MS Access 2016 instructions (see above) might work. In that version, you need to use the Windows ODBC administrator to set up the data connection outside of MS Access. I had trouble when I used the 64-bit version of the ODBC administrator to set up the data connection, so if you get an error with 64-bit, you might want to try the 32-bit version of the ODBC administrator.
 
+## Running Pre-fab LDP Queries (from GitHub Repository)
+
+As with many integrated library systems (ILS) of the past, Microsoft Access can be used as your front-end SQL query-writing utility for FOLIO’s Library Data Platform (LDP). When building one’s own queries in Access, interactions with the LDP should conform to one’s previous experiences with other ILS.
+
+However, when taking advantage of the GitHub repository for pre-fab LDP queries, a slightly different pass-through query procedure will be necessary. This guide will walk you through that process for a machine running Windows 10.
+
+### Through Select Your Query
+
+* Navigate to the LDP query repository on GitHub: https://github.com/folio-org/ldp-analytics
+* Click on the “sql” folder link
+
+![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_queries_1.png)
+
