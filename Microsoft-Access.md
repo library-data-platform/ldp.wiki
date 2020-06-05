@@ -10,3 +10,11 @@ First, make sure your Windows machine has the right driver to connect to a Postg
 4. If you don't know if you have 32-bit or 64-bit Windows, go to your Windows settings and look for "About this PC".  You should see something like "System type", which should say 32-bit or 64-bit.  Most machines these days are 64-bit.
 5. Download the right .zip file, then extract the contents to get to the .msi file
 6. Run the .msi file to install the drivers
+
+## Setup for MS Access 2016
+
+1. Set up new ODBC data source in Windows:
+
+* Navigate to Control Panel\All Control Panel Items\Administrative Tools
+* Select the appropriate “ODBC Data Sources” link (32 or 64-bit)
+
