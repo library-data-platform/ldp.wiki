@@ -83,3 +83,15 @@ Note: these instructions work for MS Access 2019. If they do not work for previo
 
 ![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_passthrough_1.png)
 
+Popup Window:
+
+* Once you click “run” to execute the pass-through query, Access will ask you to identify the data source you’re querying.
+* Click the “Machine Data Source” tab to access the ODBC data source you set up earlier. Click on that data source and then the “OK” button.
+
+![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_passthrough_2.png)
+
+Next Screen:
+
+* Your query will run and the results should display in the query window
+
+![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_passthrough_3.png)
