@@ -1,4 +1,4 @@
-## Connecting with MS Access 2016
+## Connecting with Access 2016
 
 1. Set up new ODBC data source in Windows:
 
