@@ -1,4 +1,4 @@
-## Connecting with MS Access 2019
+## Connecting with Access 2019
 
 ### Creating an MS Access file and setting up the connection
 
