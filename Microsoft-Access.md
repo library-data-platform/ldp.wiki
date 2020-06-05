@@ -18,3 +18,4 @@ First, make sure your Windows machine has the right driver to connect to a Postg
 * Navigate to Control Panel\All Control Panel Items\Administrative Tools
 * Select the appropriate “ODBC Data Sources” link (32 or 64-bit)
 
+![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_2016_1.png)
