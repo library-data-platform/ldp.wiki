@@ -6,6 +6,8 @@
 * From Connect… To a Server… More… select PostgreSQL
 * Input connection details
 
+![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/tableau_1.png)
+
 ## Executing Custom SQL
 
 * Select “New Custom SQL” from sidebar
