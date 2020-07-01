@@ -33,8 +33,8 @@
 
 ![](https://raw.githubusercontent.com/wiki/folio-org/ldp/images/microsoft_access_2016_5.png)
 
-* In the next window that opens, click the “Select All” button on the right, click the “Save password” box so that it is checked, and click the “OK” button.
-* A series of dialog boxes will open that tell you the remembered password will not be encrypted within the file. Click “Save Password” in each window.
+* In the next window that opens, select some or all "public" tables (i.e. tables with names that start with "`public.`"), and click the “OK” button.
+* The tables will start to import.
 
 ![](https://raw.githubusercontent.com/wiki/library-data-platform/ldp/images/microsoft_access_2016_6.png)
 
